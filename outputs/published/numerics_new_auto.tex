@@ -1,0 +1,29 @@
+\begin{table}[t]\centering\small
+\caption{Stiffness of the fresh-point cost. For fresh points $x_0$ uniform in $B(0,0.8)$ and $e=\pm1,\pm2$: $k:=D/(\kappa_ne^2)$ with $D=W_n(\hat f(x_0)+e)-V_n$ and $\kappa_n=n^{\beta_d-1}/(\sigma\lambda_d(n))$ as in (S); quantiles over all samples, fresh points and $e$. $k/r_0^2$ uses $r_0=\max\{1,\eps/\rho(x_0)\}$; $k_{\mathrm{mean}}:=2nD/(V_ne^2)$ compares with the mean curvature of \cref{prop:curv}.}\label{tab:stiff}
+\begin{tabular}{@{}rrrrrrrrr@{}}\toprule
+$d$ & $n$ & cases & median $k$ & $10\%$ of $k$ & min $k$ & median $k_{\mathrm{mean}}$ & median $q$ & min $q$\\\midrule
+2 & 100 & 64 & 3.25 & 0.94 & 0.26 & 0.82 & 0.58 & 0.29\\
+2 & 200 & 33 & 3.11 & 0.47 & 0.26 & 0.85 & 0.54 & 0.31\\
+2 & 400 & 5 & 1.55 & 0.71 & 0.65 & 0.33 & 0.46 & 0.45\\
+3 & 100 & 64 & 1.54 & 0.89 & 0.60 & 1.07 & 0.55 & 0.39\\
+3 & 200 & 48 & 1.58 & 0.54 & 0.46 & 1.01 & 0.52 & 0.26\\
+3 & 400 & 12 & 1.60 & 0.94 & 0.91 & 0.94 & 0.54 & 0.45\\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[t]\centering\small
+\caption{The active basis as an interpolation scheme. Medians over samples of: the mean Lebesgue function $\Lambda_1=\avg_\B\sum_k|\ell_k|$ of $I_{\mathrm{act}}$; the worst-case $L^2(\B)$ error on the unit ball of the native space of the Mat\'ern-$\frac32$ kernel ($=H^{(d+3)/2}$), restricted to the span of $3n$ random kernel translates, for $I_{\mathrm{act}}$ and for kernel interpolation on the same points; and the median error for random elements of that span.}\label{tab:active}
+\begin{tabular}{@{}rrrrrrrr@{}}\toprule
+$d$ & $n$ & samples & $\Lambda_1$ & worst, active & worst, kernel & typical, active & typical, kernel\\\midrule
+2 & 100 & 3 & 46 & 0.79 & 0.037 & 0.044 & 0.0069\\
+2 & 200 & 3 & 97 & 0.47 & 0.032 & 0.026 & 0.0035\\
+2 & 400 & 2 & 257 & 0.64 & 0.011 & 0.020 & 0.0014\\
+2 & 800 & 2 & 710 & 0.87 & 0.005 & 0.015 & 0.0006\\
+3 & 100 & 2 & 56 & 1.54 & 0.067 & 0.118 & 0.0160\\
+3 & 200 & 2 & 143 & 2.32 & 0.050 & 0.093 & 0.0091\\
+3 & 400 & 2 & 410 & 4.02 & 0.032 & 0.102 & 0.0045\\
+\bottomrule\end{tabular}\end{table}
+\newcommand{\gammahatA}{0.07}
+\newcommand{\gammaerrA}{0.09}
+\newcommand{\rcrangeA}{1.46\text{--}3.40}
+\newcommand{\gammahatB}{0.51}
+\newcommand{\gammaerrB}{0.14}
+\newcommand{\rcrangeB}{1.60\text{--}2.03}
