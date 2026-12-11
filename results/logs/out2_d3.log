@@ -1,0 +1,29 @@
+{"d": 3, "n": 200, "seed": 0, "r": 1, "lin_resp_over_halfDelta": 1.4088365024151215, "overshoot_unit": 1.86361927106331, "V_unit": 474.7894100401079, "V_lin": 467.13961839114836}
+{"d": 3, "n": 200, "seed": 0, "r": 2, "lin_resp_over_halfDelta": 1.9467368313661528, "overshoot_unit": 2.092465660637476, "V_unit": 479.9971640005436, "V_lin": 466.1834591130743}
+{"d": 3, "n": 200, "seed": 0, "r": 4, "lin_resp_over_halfDelta": 2.782157500248068, "overshoot_unit": 2.985583769239848, "V_unit": 500.7287344419313, "V_lin": 465.85946007097914}
+{"d": 3, "n": 200, "seed": 0, "r": 8, "lin_resp_over_halfDelta": 5.829273952487036, "overshoot_unit": 4.145091166503546, "V_unit": 565.2753053448752, "V_lin": 465.795772127005}
+{"d": 3, "n": 200, "seed": 0, "r": 16, "lin_resp_over_halfDelta": 10.500625729631526, "overshoot_unit": 3.864931743785854, "V_unit": 736.3622927426488, "V_lin": 465.7218925121535}
+{"d": 3, "n": 200, "seed": 0, "r": 32, "lin_resp_over_halfDelta": 19.239504103095353, "overshoot_unit": 3.3726420962802797, "V_unit": 1103.7253409889606, "V_lin": 465.6120530946405}
+{"d": 3, "n": 200, "seed": 0, "r": 64, "lin_resp_over_halfDelta": 37.98108437848381, "overshoot_unit": 3.43181907765835, "V_unit": 1853.5797172700638, "V_lin": 465.6613627587286}
+{"d": 3, "n": 200, "seed": 1, "r": 1, "lin_resp_over_halfDelta": 1.076074601163616, "overshoot_unit": 3.666297630035241, "V_unit": 680.4979616836615, "V_lin": 698.3833498669264}
+{"d": 3, "n": 200, "seed": 1, "r": 2, "lin_resp_over_halfDelta": 1.9578414291659123, "overshoot_unit": 4.239044778243149, "V_unit": 689.0503286273907, "V_lin": 690.6176220226306}
+{"d": 3, "n": 200, "seed": 1, "r": 4, "lin_resp_over_halfDelta": 2.608266736897141, "overshoot_unit": 4.160972357421148, "V_unit": 707.6349039937394, "V_lin": 688.7946060595968}
+{"d": 3, "n": 200, "seed": 1, "r": 8, "lin_resp_over_halfDelta": 4.019627969567075, "overshoot_unit": 4.544481124943586, "V_unit": 764.1963381989777, "V_lin": 687.9820446367326}
+{"d": 3, "n": 200, "seed": 1, "r": 16, "lin_resp_over_halfDelta": 6.260465794460435, "overshoot_unit": 3.922912520521604, "V_unit": 919.3832011883334, "V_lin": 687.4695539173744}
+{"d": 3, "n": 200, "seed": 1, "r": 32, "lin_resp_over_halfDelta": 11.061966733509717, "overshoot_unit": 3.884250061753126, "V_unit": 1279.4981772752794, "V_lin": 687.207405740229}
+{"d": 3, "n": 200, "seed": 1, "r": 64, "lin_resp_over_halfDelta": 23.797780397149133, "overshoot_unit": 3.914708873802325, "V_unit": 2021.5048650753483, "V_lin": 687.0045308664041}
+{"d": 3, "n": 200, "seed": 2, "r": 1, "lin_resp_over_halfDelta": 1.2247926606653363, "overshoot_unit": 2.540124846768987, "V_unit": 635.4509266754765, "V_lin": 656.444233192034}
+{"d": 3, "n": 200, "seed": 2, "r": 2, "lin_resp_over_halfDelta": 1.9537525834252492, "overshoot_unit": 2.7273479952299806, "V_unit": 643.6653682754484, "V_lin": 650.4563064805187}
+{"d": 3, "n": 200, "seed": 2, "r": 4, "lin_resp_over_halfDelta": 2.051392128580501, "overshoot_unit": 2.817604690041073, "V_unit": 660.8126841877744, "V_lin": 646.9570852543026}
+{"d": 3, "n": 200, "seed": 2, "r": 8, "lin_resp_over_halfDelta": 1.8463445708454067, "overshoot_unit": 3.358530147358994, "V_unit": 717.4671824701608, "V_lin": 645.6763777457363}
+{"d": 3, "n": 200, "seed": 2, "r": 16, "lin_resp_over_halfDelta": 3.807649382627451, "overshoot_unit": 3.8050671906094626, "V_unit": 870.7194678784097, "V_lin": 644.9467616447075}
+{"d": 3, "n": 200, "seed": 2, "r": 32, "lin_resp_over_halfDelta": 6.573469913060183, "overshoot_unit": 3.7317500575783447, "V_unit": 1200.8285152597327, "V_lin": 644.5533124779604}
+{"d": 3, "n": 200, "seed": 2, "r": 64, "lin_resp_over_halfDelta": 9.719676629197089, "overshoot_unit": 4.009302132303321, "V_unit": 1916.959599744539, "V_lin": 644.3409331713931}
+SUMMARY (mean over seeds): r, linear response/(Delta/2), overshoot for labels +-1
+1 1.24 2.69
+2 1.95 3.02
+4 2.48 3.32
+8 3.9 4.02
+16 6.86 3.86
+32 12.29 3.66
+64 23.83 3.79

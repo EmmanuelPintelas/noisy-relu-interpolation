@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Noisy Interpolation by Weight-Decay ReLU Networks in Dimension d >= 2: The Price of Interpolation and the Landscape of Overfitting (code and raw results)"
+type: software
+authors:
+  - family-names: Pintelas
+    given-names: Emmanuel
+    affiliation: "Department of Statistics and Insurance Science, University of Piraeus, Greece"
+repository-code: "https://github.com/EmmanuelPintelas/noisy-relu-interpolation"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Noisy Interpolation by Weight-Decay ReLU Networks in Dimension d >= 2: The Price of Interpolation and the Landscape of Overfitting"
+  authors:
+    - family-names: Pintelas
+      given-names: Emmanuel
+  status: submitted
+  year: 2026

@@ -1,0 +1,60 @@
+noisy-relu-interpolation: index of files
+Code and raw results for E. Pintelas, "Noisy Interpolation by Weight-Decay ReLU Networks in Dimension
+d >= 2: The Price of Interpolation and the Landscape of Overfitting". See README.md for instructions.
+
+README.md                      installation, checks, full reproduction, provenance of the raw results
+INDEX.txt                      this list
+LICENSE                        MIT License
+CITATION.cff                   citation metadata
+requirements.txt               Python packages and versions used
+.gitignore                     files that git ignores (the re-run folder rerun/)
+reproduce_all.py               re-runs every experiment from scratch, stage by stage, and checks the results
+
+code/cg.py                     column-generation solver for minimum-norm interpolation
+code/exp1_scaling.py           scaling experiment (Figure 2, Tables SM1, SM2)
+code/exp2_pairs.py             planted close pair (Table SM3)
+code/exp3_fpc.py               stiffness of the fresh-point cost (Table SM4)
+code/exp4_jprice.py            pair price and tilt (Figure SM2)
+code/exp6_path.py              path of the fresh-point problem (Section SM9.1)
+code/exp7_curv.py              sliding atoms (Section SM9.1)
+code/exp8_active.py            active basis as an interpolation scheme (Table SM5)
+code/make_tables.py            Tables SM1-SM3 and Figure 2
+code/make_new.py               Tables SM4, SM5, crossover exponents, Figure SM2
+code/make_phase.py             Figure 1 (schematic, no data)
+code/fig_pair.py               Figure SM1 (re-solves the planted pair)
+code/check_paper_numbers.py    recomputes and checks every number quoted in the paper
+code/spot_check.py             regenerates the random inputs and re-solves a sample of published cases
+code/runtools.py               runs one experiment command (used by reproduce_all.py and spot_check.py)
+
+results/out1_d2.json           scaling experiment (exp1_scaling.py), d = 2: 36 rows
+results/out1_d3.json           scaling experiment (exp1_scaling.py), d = 3: 28 rows
+results/out2_d2.json           planted close pair (exp2_pairs.py), d = 2: 28 rows
+results/out2_d3.json           planted close pair (exp2_pairs.py), d = 3: 21 rows
+results/out3_d2.json           stiffness of the fresh-point cost (exp3_fpc.py), d = 2: 102 rows
+results/out3_d3.json           stiffness of the fresh-point cost (exp3_fpc.py), d = 3: 124 rows
+results/out4_d2.json           pair price and tilt (exp4_jprice.py), d = 2: 72 rows
+results/out4_d3.json           pair price and tilt (exp4_jprice.py), d = 3: 56 rows
+results/out6_n100.json         path of the fresh-point problem (exp6_path.py), d = 2, n = 100: 180 rows
+results/out7_n100.json         sliding atoms (exp7_curv.py), d = 2, n = 100: 3 rows
+results/out8_d2.json           active basis (exp8_active.py), d = 2: 10 rows
+results/out8_d3.json           active basis (exp8_active.py), d = 3: 6 rows
+results/sol/ (64 files)        minimisers of the scaling experiment, d{2,3}_n{N}_s{S}.npz: sample X, labels y,
+                               neurons (anchors K, directions W), coefficients a, affine part beta, dual vector c
+results/logs/out1_d2.log       console output of the runs that wrote out1_d2.json
+results/logs/out1_d3.log       console output of the runs that wrote out1_d3.json
+results/logs/out2_d2.log       console output of the runs that wrote out2_d2.json
+results/logs/out2_d3.log       console output of the runs that wrote out2_d3.json
+results/logs/out3_d2_first_runs.log console output of the first stiffness runs, d = 2 (rows without W0 superseded)
+results/logs/out3_d2_recomputation.log console output of the recomputation of those rows with the current script
+results/logs/out3_d3_first_runs.log console output of the first stiffness runs, d = 3 (rows without W0 superseded)
+results/logs/out3_d3_recomputation.log console output of the recomputation of those rows with the current script
+results/logs/out4_d2.log       console output of the runs that wrote out4_d2.json
+results/logs/out4_d3.log       console output of the runs that wrote out4_d3.json
+
+outputs/fig_phase.pdf          Figure 1
+outputs/fig_scaling.pdf        Figure 2
+outputs/fig_pair.pdf           Figure SM1
+outputs/fig_jprice.pdf         Figure SM2
+outputs/numerics_tables_auto.tex Tables SM1-SM3 (LaTeX)
+outputs/numerics_new_auto.tex  Tables SM4, SM5 and the crossover exponents (LaTeX)
+outputs/published/             copies of the six files above, never overwritten by the scripts
